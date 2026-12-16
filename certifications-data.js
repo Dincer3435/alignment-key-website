@@ -1,7 +1,7 @@
 /* ============================================================
    Alignment Key — Upcoming Certifications data
    Bu dosya admin-certifications.html paneli ile olusturulmustur.
-   Son guncelleme: 2026-09-18 15:20 (UTC)
+   Son guncelleme: 2026-12-16 (UTC)
    ============================================================ */
 window.AK_CERTIFICATIONS = [
   {
@@ -71,75 +71,6 @@ window.AK_CERTIFICATIONS = [
     },
     "smallprint": "Full refund available until 14 Dec 2026. VAT excluded.",
     "icfBadge": true
-  },
-  {
-    "id": "l1-de-2026-10",
-    "level": "1",
-    "language": "German",
-    "featured": false,
-    "title": "PathKEY Level 1 Certification",
-    "outcome": "→ PathKEY Certified Coach",
-    "description": "A German-language Level 1 cohort is planned for the end of October. Pricing is not published yet — apply now to join the early bird list and be first to know when enrollment opens.",
-    "status": {
-      "label": "Early Bird",
-      "tone": "few"
-    },
-    "trainer": {
-      "name": "Manuela Barrera",
-      "role": "PathKEY Trainer",
-      "initials": "MB",
-      "photo": "",
-      "profileUrl": ""
-    },
-    "meta": [
-      {
-        "k": "Language",
-        "v": "German"
-      },
-      {
-        "k": "Starts",
-        "v": "Planned for end Oct 2026"
-      },
-      {
-        "k": "Schedule",
-        "v": "To be announced"
-      },
-      {
-        "k": "Duration",
-        "v": "6 weeks"
-      },
-      {
-        "k": "Format",
-        "v": "Live Online"
-      },
-      {
-        "k": "Cohort Size",
-        "v": "Max 12"
-      },
-      {
-        "k": "Trainer",
-        "v": "Manuela Barrera"
-      },
-      {
-        "k": "Outcome",
-        "v": "Certified Coach"
-      }
-    ],
-    "price": {
-      "value": "TBA",
-      "note": "Price to be announced"
-    },
-    "primaryCta": {
-      "label": "Apply for Early Bird",
-      "url": "contact.html",
-      "style": "out"
-    },
-    "secondaryCta": {
-      "label": "",
-      "url": ""
-    },
-    "smallprint": "",
-    "icfBadge": false
   },
   {
     "id": "l1-sr-2027-01",
@@ -277,6 +208,75 @@ window.AK_CERTIFICATIONS = [
       "url": "coaches.html"
     },
     "smallprint": "Early bird pricing. Full refund available until the stated refund deadline. VAT excluded.",
+    "icfBadge": false
+  },
+  {
+    "id": "l1-de-2027-03",
+    "level": "1",
+    "language": "German",
+    "featured": false,
+    "title": "PathKEY Level 1 Certification",
+    "outcome": "→ PathKEY Certified Coach",
+    "description": "A German-language Level 1 cohort is planned for the end of October. Pricing is not published yet — apply now to join the early bird list and be first to know when enrollment opens.",
+    "status": {
+      "label": "Early Bird",
+      "tone": "few"
+    },
+    "trainer": {
+      "name": "Manuela Barrera",
+      "role": "PathKEY Trainer",
+      "initials": "MB",
+      "photo": "",
+      "profileUrl": ""
+    },
+    "meta": [
+      {
+        "k": "Language",
+        "v": "German"
+      },
+      {
+        "k": "Starts",
+        "v": "Planned for March 2027"
+      },
+      {
+        "k": "Schedule",
+        "v": "To be announced"
+      },
+      {
+        "k": "Duration",
+        "v": "6 weeks"
+      },
+      {
+        "k": "Format",
+        "v": "Live Online"
+      },
+      {
+        "k": "Cohort Size",
+        "v": "Max 12"
+      },
+      {
+        "k": "Trainer",
+        "v": "Manuela Barrera"
+      },
+      {
+        "k": "Outcome",
+        "v": "Certified Coach"
+      }
+    ],
+    "price": {
+      "value": "TBA",
+      "note": "Price to be announced"
+    },
+    "primaryCta": {
+      "label": "Apply for Early Bird",
+      "url": "contact.html",
+      "style": "out"
+    },
+    "secondaryCta": {
+      "label": "",
+      "url": ""
+    },
+    "smallprint": "",
     "icfBadge": false
   }
 ];
