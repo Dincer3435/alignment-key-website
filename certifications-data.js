@@ -217,7 +217,7 @@ window.AK_CERTIFICATIONS = [
     "featured": false,
     "title": "PathKEY Level 1 Certification",
     "outcome": "→ PathKEY Certified Coach",
-    "description": "A German-language Level 1 cohort is planned for the end of October. Pricing is not published yet — apply now to join the early bird list and be first to know when enrollment opens.",
+    "description": "A German-language Level 1 cohort is planned for March 2027. Pricing is not published yet — apply now to join the early bird list and be first to know when enrollment opens.",
     "status": {
       "label": "Early Bird",
       "tone": "few"
