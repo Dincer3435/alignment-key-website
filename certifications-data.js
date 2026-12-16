@@ -5,74 +5,6 @@
    ============================================================ */
 window.AK_CERTIFICATIONS = [
   {
-    "id": "l1-en-2026-10-27",
-    "level": "1",
-    "language": "English",
-    "featured": false,
-    "title": "PathKEY Level 1 Certification",
-    "outcome": "→ PathKEY Certified Coach · ICF Accredited – 16 CCE",
-    "description": "Learn to understand and apply PathKEY insights in one-to-one coaching, career development and career transition. Led by the Alignment Key founders.",
-    "status": {
-      "label": "Enrollment Open",
-      "tone": "open"
-    },
-    "trainer": {
-      "name": "Banu Çetin & Dinçer Çetin",
-      "role": "PathKEY Trainers · Co-founders",
-      "initials": "BD",
-      "photo": "",
-      "profileUrl": "story-vision.html#founders"
-    },
-    "meta": [
-      {
-        "k": "Language",
-        "v": "English"
-      },
-      {
-        "k": "Starts",
-        "v": "07 Dec 2026"
-      },
-      {
-        "k": "Schedule",
-        "v": "Mondays · 19:00 CET"
-      },
-      {
-        "k": "Duration",
-        "v": "6 weeks"
-      },
-      {
-        "k": "Format",
-        "v": "Live Online"
-      },
-      {
-        "k": "Cohort Size",
-        "v": "Max 12"
-      },
-      {
-        "k": "Trainer",
-        "v": "Banu Çetin & Dinçer Çetin"
-      },
-      {
-        "k": "Accreditation",
-        "v": "ICF Accredited – 16 CCE"
-      }
-    ],
-    "price": {
-      "value": "€950",
-      "note": "+ VAT"
-    },
-    "primaryCta": {
-      "label": "Reserve Your Place",
-      "url": "https://buy.stripe.com/4gM6oIc5d6FI2do4qw5c40H"
-    },
-    "secondaryCta": {
-      "label": "Explore Level 1 Program",
-      "url": "coaches.html"
-    },
-    "smallprint": "Full refund available until 14 Dec 2026. VAT excluded.",
-    "icfBadge": true
-  },
-  {
     "id": "l1-sr-2027-01",
     "level": "1",
     "language": "Serbian",
@@ -209,6 +141,74 @@ window.AK_CERTIFICATIONS = [
     },
     "smallprint": "Early bird pricing. Full refund available until the stated refund deadline. VAT excluded.",
     "icfBadge": false
+  },
+  {
+    "id": "l1-en-2027-02",
+    "level": "1",
+    "language": "English",
+    "featured": false,
+    "title": "PathKEY Level 1 Certification",
+    "outcome": "→ PathKEY Certified Coach · ICF Accredited – 16 CCE",
+    "description": "Learn to understand and apply PathKEY insights in one-to-one coaching, career development and career transition. Led by the Alignment Key founders.",
+    "status": {
+      "label": "Enrollment Open",
+      "tone": "open"
+    },
+    "trainer": {
+      "name": "Banu Çetin & Dinçer Çetin",
+      "role": "PathKEY Trainers · Co-founders",
+      "initials": "BD",
+      "photo": "",
+      "profileUrl": "story-vision.html#founders"
+    },
+    "meta": [
+      {
+        "k": "Language",
+        "v": "English"
+      },
+      {
+        "k": "Starts",
+        "v": "15 Feb 2027"
+      },
+      {
+        "k": "Schedule",
+        "v": "Mondays · 19:00 CET"
+      },
+      {
+        "k": "Duration",
+        "v": "6 weeks"
+      },
+      {
+        "k": "Format",
+        "v": "Live Online"
+      },
+      {
+        "k": "Cohort Size",
+        "v": "Max 12"
+      },
+      {
+        "k": "Trainer",
+        "v": "Banu Çetin & Dinçer Çetin"
+      },
+      {
+        "k": "Accreditation",
+        "v": "ICF Accredited – 16 CCE"
+      }
+    ],
+    "price": {
+      "value": "€950",
+      "note": "+ VAT"
+    },
+    "primaryCta": {
+      "label": "Reserve Your Place",
+      "url": "https://buy.stripe.com/4gM6oIc5d6FI2do4qw5c40H"
+    },
+    "secondaryCta": {
+      "label": "Explore Level 1 Program",
+      "url": "coaches.html"
+    },
+    "smallprint": "Full refund available until 22 Feb 2027. VAT excluded.",
+    "icfBadge": true
   },
   {
     "id": "l1-de-2027-03",
