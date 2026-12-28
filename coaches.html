@@ -218,8 +218,17 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   @media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
   /* ===== testimonials ===== */
   .tsm-sec{background:var(--panel);border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
-  .tsm-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
-  @media(max-width:980px){.tsm-grid{grid-template-columns:1fr;max-width:660px;margin:0 auto}}
+  .tsm-car{--gap:22px}
+  .tsm-track{display:flex;gap:var(--gap);overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;scrollbar-width:none;padding:6px 0 34px}
+  .tsm-track::-webkit-scrollbar{display:none}
+  .tsm-track:focus-visible{outline:2px solid var(--teal);outline-offset:4px;border-radius:var(--radius-lg)}
+  .tsm-track .tsm{flex:0 0 calc((100% - 2*var(--gap))/3);scroll-snap-align:start}
+  .tsm-nav{display:flex;justify-content:center;gap:12px}
+  .tsm-nav button{width:46px;height:46px;border-radius:50%;border:1px solid var(--border);background:var(--white);color:var(--teal);display:grid;place-items:center;cursor:pointer;transition:background .2s,color .2s,opacity .2s}
+  .tsm-nav button:hover:not(:disabled){background:var(--teal);color:#fff}
+  .tsm-nav button:disabled{opacity:.35;cursor:default}
+  .tsm-more{display:none;align-self:flex-start;margin-top:12px;padding:6px 0;border:0;background:none;color:var(--teal);font:inherit;font-size:14.5px;font-weight:700;cursor:pointer}
+  @media(max-width:980px){.tsm-car{max-width:660px;margin:0 auto}}
   .tsm{position:relative;background:var(--white);border:1px solid var(--border);border-radius:var(--radius-lg);padding:32px 28px 26px;display:flex;flex-direction:column;box-shadow:0 1px 2px rgba(30,30,30,.04),0 10px 34px rgba(19,119,128,.06)}
   .tsm-q{width:30px;height:22px;flex:0 0 auto}
   .tsm blockquote{margin:16px 0 0;flex:1}
@@ -231,6 +240,13 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .tsm-who b{display:block;font-size:15px;font-weight:700;color:var(--ink);line-height:1.3}
   .tsm-who em{display:block;font-style:normal;font-size:12.5px;color:var(--body);line-height:1.4;margin-top:3px}
   @media(max-width:640px){.tsm{padding:26px 22px 22px}}
+  @media(min-width:981px){.tsm-track .tsm-wide{flex-basis:calc((100% - 2*var(--gap))/3*2 + var(--gap))}.tsm-wide blockquote{columns:2;column-gap:36px}}
+  @media(max-width:980px){
+    .tsm-track .tsm{flex-basis:100%}
+    .js-tsm .tsm-more{display:block}
+    .js-tsm .tsm-wide:not(.open) blockquote{flex:0 0 auto;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:11;overflow:hidden}
+    .js-tsm .tsm-wide figcaption{margin-top:auto}
+  }
   /* ===== end testimonials ===== */
   /* brand logo image */
   .logo{gap:0}
@@ -539,9 +555,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <h2>What certified coaches say.</h2>
       <p>Coaches and consultants from across the network on the certification materials, the depth of the methodology, and the support that comes with it.</p>
     </div>
-    <div class="tsm-grid">
+    <div class="tsm-car reveal" id="tsm-car">
+    <div class="tsm-track" id="tsm-track" tabindex="0" role="region" aria-label="Testimonials from certified coaches">
 
-      <figure class="tsm reveal">
+      <figure class="tsm">
         <svg class="tsm-q" viewBox="0 0 32 24" fill="none" aria-hidden="true"><path d="M13 3C7 5 3 9.6 3 15.4V21h9v-8H8.4c.3-3 2.2-5.4 5.2-6.6zM29 3c-6 2-10 6.6-10 12.4V21h9v-8h-3.6c.3-3 2.2-5.4 5.2-6.6z" fill="#DBB100"/></svg>
         <blockquote>
           <p>I hold several other professional certifications, but the PathKEY materials go far beyond anything I&rsquo;ve received before. They made it easy to prepare my workshop materials and gave me confidence that I could deliver a polished, high-quality experience.</p>
@@ -553,7 +570,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </figcaption>
       </figure>
 
-      <figure class="tsm reveal">
+      <figure class="tsm">
         <svg class="tsm-q" viewBox="0 0 32 24" fill="none" aria-hidden="true"><path d="M13 3C7 5 3 9.6 3 15.4V21h9v-8H8.4c.3-3 2.2-5.4 5.2-6.6zM29 3c-6 2-10 6.6-10 12.4V21h9v-8h-3.6c.3-3 2.2-5.4 5.2-6.6z" fill="#DBB100"/></svg>
         <blockquote>
           <p>It is an honor to be part of such an integrated, holistic and highly competent international community &mdash; like-minded people with diverse approaches, learning and developing across cultures.</p>
@@ -565,7 +582,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </figcaption>
       </figure>
 
-      <figure class="tsm reveal">
+      <figure class="tsm">
         <svg class="tsm-q" viewBox="0 0 32 24" fill="none" aria-hidden="true"><path d="M13 3C7 5 3 9.6 3 15.4V21h9v-8H8.4c.3-3 2.2-5.4 5.2-6.6zM29 3c-6 2-10 6.6-10 12.4V21h9v-8h-3.6c.3-3 2.2-5.4 5.2-6.6z" fill="#DBB100"/></svg>
         <blockquote>
           <p>PathKEY is much more than an assessment tool &mdash; it is a structured professional ecosystem that gives coaches and consultants a clear framework for working with clients.</p>
@@ -577,9 +594,60 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </figcaption>
       </figure>
 
+      <figure class="tsm tsm-wide">
+        <svg class="tsm-q" viewBox="0 0 32 24" fill="none" aria-hidden="true"><path d="M13 3C7 5 3 9.6 3 15.4V21h9v-8H8.4c.3-3 2.2-5.4 5.2-6.6zM29 3c-6 2-10 6.6-10 12.4V21h9v-8h-3.6c.3-3 2.2-5.4 5.2-6.6z" fill="#DBB100"/></svg>
+        <blockquote>
+          <p>I am delighted and proud to have been part of the very first cohort of the PathKEY Certification Program!</p>
+          <p>The unique PathKEY system represents a significant step forward for managers, professionals and organisations when it comes to career path assessment, leadership development and strengthening team dynamics.</p>
+          <p>Drawing on modern personality theories and positive psychology, its highly personalised reports foster greater self-awareness, provide insights into role alignment and identify meaningful opportunities for career and business growth.</p>
+          <p><strong>Building your self-confidence not on what is missing, but on what is already inherent in you!</strong> This is an approach that particularly resonates with me.</p>
+          <p>Last but not least, the co-founders, Banu and Din&ccedil;er, are remarkable individuals, creating a collaborative ecosystem in which we can develop new business opportunities and approaches for the benefit of all.</p>
+          <p>I wholeheartedly recommend this certification program to certified Coaches and BG5 Consultants who wish to broaden their expertise, enrich their professional practice and deliver even greater value to their clients.</p>
+        </blockquote>
+        <button class="tsm-more" type="button" aria-expanded="false">Read more</button>
+        <figcaption>
+          <span class="tsm-av">VL</span>
+          <span class="tsm-who"><b>V&eacute;ronique Lecompte</b><em>Expert in Career &amp; Professional Development &middot; Affiliate Partner</em></span>
+        </figcaption>
+      </figure>
+
+    </div>
+    <div class="tsm-nav">
+      <button type="button" id="tsm-prev" aria-label="Previous testimonials" aria-controls="tsm-track"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <button type="button" id="tsm-next" aria-label="Next testimonials" aria-controls="tsm-track"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+    </div>
+
     </div>
   </div>
 </section>
+<script>
+(function(){
+  var car=document.getElementById('tsm-car'),track=document.getElementById('tsm-track'),
+      prev=document.getElementById('tsm-prev'),next=document.getElementById('tsm-next');
+  if(!car||!track) return;
+  car.classList.add('js-tsm');
+  function sync(){
+    var max=track.scrollWidth-track.clientWidth;
+    prev.disabled=track.scrollLeft<=4;
+    next.disabled=track.scrollLeft>=max-4;
+  }
+  function go(dir){
+    var calm=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    track.scrollBy({left:dir*(track.clientWidth+22),behavior:calm?'auto':'smooth'});
+  }
+  prev.addEventListener('click',function(){go(-1)});
+  next.addEventListener('click',function(){go(1)});
+  track.addEventListener('scroll',sync,{passive:true});
+  window.addEventListener('resize',sync);
+  var more=car.querySelector('.tsm-more');
+  if(more) more.addEventListener('click',function(){
+    var open=more.closest('.tsm').classList.toggle('open');
+    more.textContent=open?'Read less':'Read more';
+    more.setAttribute('aria-expanded',open);
+  });
+  sync();
+})();
+</script>
 
 <!-- FINAL CTA -->
 <section class="final" id="apply">
