@@ -14,8 +14,8 @@ change each one identically, and confirm none were missed. A sweep is finished o
 search for the old text returns zero results (apart from intentional exceptions you list in the PR).
 
 ```bash
-grep -rn --include=*.html "old text" .        # find every copy
-grep -rn --include=*.html "old text" . | wc -l  # must be 0 after the sweep
+grep -rn --include='*.html' --include='*.js' "old text" .        # find every copy
+grep -rn --include='*.html' --include='*.js' "old text" . | wc -l  # must be 0 after the sweep
 ```
 
 Pages without the standard header/footer (leave these out of menu and footer sweeps):
@@ -36,16 +36,19 @@ Known locations (verify with the sweep search; wording varies, e.g. "coaches", "
 
 | Figure | Where it appears |
 |---|---|
-| Coach count `41+` | `index.html` (stat band "certified coaches"), `coaches.html` (hero strip "41+ certified coaches worldwide", "41+ certified professionals in 16 countries", big stat `41+`), `partner-network.html` ("41+ Certified Practitioners" proof strip + stat band), `case-studies.html` (stat card "certified coaches in the ecosystem") |
-| Country count `16` | `coaches.html` ("…in 16 countries"), `partner-network.html` ("16 Countries" proof strip + stat band) |
-| `16` ICF CCE credits | `coaches.html`, `faq.html`, `accreditation-science.html` (including its meta description), `case-studies.html`, `index.html` hero strip, `certifications-data.js` |
-| `40+` pages of insights | `academic-institutions.html` |
+| Coach count `41+` | `index.html` (stat band "certified coaches"), `coaches.html` (hero strip "41+ certified coaches worldwide", "41+ certified professionals in 16 countries", big stat `41+`), `partner-network.html` ("41+ Certified Practitioners" proof strip + stat band), `case-studies.html` (stat card "certified coaches in the ecosystem"), `assets/ak-cohort-promo.js` (pop-up: "Join 41+ certified coaches in 16 countries") |
+| Country count `16` | `coaches.html` ("…in 16 countries"), `partner-network.html` ("16 Countries" proof strip + stat band), `assets/ak-cohort-promo.js` (same pop-up line) |
+| `16` ICF CCE credits | `coaches.html`, `faq.html`, `accreditation-science.html` (including its meta description), `case-studies.html`, `index.html` hero strip, `certifications-data.js` (written "16 CCE"), `assets/ak-cohort-promo.js` (pop-up) |
+| `40+` pages (report length) | `academic-institutions.html`, `faq.html`, `platform-pathkey-career.html` |
 
 Search with several patterns, because the number may sit inside a tag by itself:
 
 ```bash
-grep -rn --include=*.html -E "41\+|16 [Cc]ountries|>16<" .
+grep -rn --include='*.html' --include='*.js' -E "41\+|16 [Cc]ountries|>16<" .
 ```
+
+The search includes `.js` files because the cohort pop-up text lives in `assets/ak-cohort-promo.js`. After
+editing that file, bump its `?v=` value in every page that loads it.
 
 Careful: `16` also means "16 ICF CCE credits". Change only the occurrences that mean the figure the
 user asked about, and list every changed file and line in the PR.
