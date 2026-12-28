@@ -18,7 +18,7 @@ small, safe and predictable.
 
 ## Other site changes
 
-**Sweep** changes (menus, adding pages, buttons, footer, figures like "41+ coaches" that repeat across
+**Sweep** changes (menus, adding pages, buttons, footer, figures like "56+ coaches" that repeat across
 pages) follow `docs/SITE-CHANGES.md`. Read it before any change outside the two data files below.
 
 ## Golden rules

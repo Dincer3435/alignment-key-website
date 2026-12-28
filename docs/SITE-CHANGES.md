@@ -25,10 +25,10 @@ Pages without the standard header/footer (leave these out of menu and footer swe
 
 ---
 
-## 1. Site-wide facts and figures (e.g. "41+ coaches", "16 countries")
+## 1. Site-wide facts and figures (e.g. "56+ coaches", "16 countries")
 
 These numbers are typed directly into the page HTML. They are **business figures supplied by the
-owner**: "41+ certified coaches" counts the whole certified ecosystem, which is larger than the
+owner**: "56+ certified coaches" counts the whole certified ecosystem, which is larger than the
 number of profiles listed in `coaches-data.js`. Use the exact number the user gives; ask if unsure.
 
 Known locations (verify with the sweep search; wording varies, e.g. "coaches", "practitioners",
@@ -36,7 +36,7 @@ Known locations (verify with the sweep search; wording varies, e.g. "coaches", "
 
 | Figure | Where it appears |
 |---|---|
-| Coach count `41+` | `index.html` (stat band "certified coaches"), `coaches.html` (hero strip "41+ certified coaches worldwide", "41+ certified professionals in 16 countries", big stat `41+`), `partner-network.html` ("41+ Certified Practitioners" proof strip + stat band), `case-studies.html` (stat card "certified coaches in the ecosystem"), `assets/ak-cohort-promo.js` (pop-up: "Join 41+ certified coaches in 16 countries") |
+| Coach count `56+` | `index.html` (stat band "certified coaches"), `coaches.html` (hero strip "56+ certified coaches worldwide", "56+ certified professionals in 16 countries", big stat `56+`), `partner-network.html` ("56+ Certified Practitioners" proof strip + stat band), `case-studies.html` (stat card "certified coaches in the ecosystem"), `assets/ak-cohort-promo.js` (pop-up: "Join 56+ certified coaches in 16 countries") |
 | Country count `16` | `coaches.html` ("…in 16 countries"), `partner-network.html` ("16 Countries" proof strip + stat band), `assets/ak-cohort-promo.js` (same pop-up line) |
 | `16` ICF CCE credits | `coaches.html`, `faq.html`, `accreditation-science.html` (including its meta description), `case-studies.html`, `index.html` hero strip, `certifications-data.js` (written "16 CCE"), `assets/ak-cohort-promo.js` (pop-up) |
 | `40+` pages (report length) | `academic-institutions.html`, `faq.html`, `platform-pathkey-career.html` |
@@ -44,7 +44,7 @@ Known locations (verify with the sweep search; wording varies, e.g. "coaches", "
 Search with several patterns, because the number may sit inside a tag by itself:
 
 ```bash
-grep -rn --include='*.html' --include='*.js' -E "41\+|16 [Cc]ountries|>16<" .
+grep -rn --include='*.html' --include='*.js' -E "56\+|16 [Cc]ountries|>16<" .
 ```
 
 The search includes `.js` files because the cohort pop-up text lives in `assets/ak-cohort-promo.js`. After
