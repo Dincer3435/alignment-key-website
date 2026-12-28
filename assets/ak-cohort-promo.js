@@ -113,7 +113,7 @@
       '<div class="akp-body">' +
       '<p class="akp-li"><span class="akp-ck">✓</span>16 ICF CCE credits (11 CC + 5 RD)</p>' +
       '<p class="akp-li"><span class="akp-ck">✓</span>Ready-to-use reports, tools &amp; PathKEY AI</p>' +
-      '<p class="akp-li"><span class="akp-ck">✓</span>Join 41+ certified coaches in 16 countries</p>' +
+      '<p class="akp-li"><span class="akp-ck">✓</span>Join 56+ certified coaches in 16 countries</p>' +
       '<div class="akp-info">' + infoBox + '</div>' +
       '<a class="akp-btn" href="' + BOOK_URL + '" data-akp="cta">Book a 30-min call →</a>' +
       '<a class="akp-btn2" href="' + COHORTS_URL + '" data-akp="cohorts">View cohort dates &amp; pricing</a>' +
